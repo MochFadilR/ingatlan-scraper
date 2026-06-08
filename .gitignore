@@ -1,0 +1,6 @@
+.env
+urls.txt
+listing_urls.txt
+results.csv
+results.json
+__pycache__/
